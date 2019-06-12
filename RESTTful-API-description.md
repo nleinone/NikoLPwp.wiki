@@ -229,8 +229,8 @@ This API can be used by the human user, for example entering a String query, and
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Initializing Github wiki and other related stuff|Niko Leinonen| 1h| 
+|Studying the topics|Niko Leinonen|2h| 
+|Writing the report|Niko Leinonen|2h| 
 |||| 
 |||| 

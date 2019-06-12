@@ -139,8 +139,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: This API allows its users to add, search, and delete Movies which they would like to watch in the future. The movies are saved in the database and can be accessed by the movie's metadata (introduced by the user when adding the movie in the database). Movies can be prioritized, making them appear in certain order while observing the wishlisted movies.
-
-
+Diagram for the concepts:
+[[/nleinone/NikoLPwp/blob/master/uploads/D1_Diagram.png|ALT TEXT]]
 
 ## API uses
 ---

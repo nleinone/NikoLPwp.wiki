@@ -222,8 +222,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
-
+:pencil2: The movie database API: https://www.themoviedb.org/documentation/api
+This API can be used by the human user, for example entering a String query, and the API delivers the closest match for that string. The API provides information about movies, such as the Movie wishlister API. This API was selected because of the similarity of the functionalities, and information themes.
 
 
 ## Resources allocation

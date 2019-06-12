@@ -91,8 +91,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
-
+:pencil2: The Movie Wishlister API is inspired by the popular Movie Database API (*https://www.themoviedb.org/documentation/api*), targeting the movie enthusiasts all over the globe with all the basic functionalities for structuring movie information. Movies (as models) can be used as various resources, structuring them as an collection, individuals, or even by genres. The information this API processes grows gradually, since data is added by external users over time. The simple structure of the API makes it easy to maintain, and more importantly, great basis for further development.
 ## Main concepts and relations
 ---
 <details>

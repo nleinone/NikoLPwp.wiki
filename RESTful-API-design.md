@@ -161,13 +161,11 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|                | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:--------------:|:------:|:-----:|:-------:|:------:|:--------:|
+|Movie Collection|X|||X|| 
+|Movie           |X|X|||X|  
+|MovieByGenre    |X|||||  
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
@@ -243,8 +241,8 @@ You can get a maximum of 13.5 points in this section:
 
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
-
+API design apiary link:
+inventoryapi6.docs.apiary.io
 
 ## REST conformance
 

@@ -115,16 +115,15 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url     | Resource description |
-|:--------------------:|:----------------:|:--------------------:|
-|Movie Collection      |Api/Movies        |Access to all movies  |
-|Movie                 |Api/Movies/Movie/ |Access to single movie|
-|MoviesByGenres        |Api/Movies/Movies-|Access to movies      |
-                        ByGenres/          sorted by movie genres                     
+|  Resource name       | Resource url             | Resource description |
+|:--------------------:|:------------------------:|:--------------------:|
+|Movie Collection      |Api/Movies                |Access to all movies  |
+|Movie                 |Api/Movies/Movie/         |Access to single movie|
+|MoviesByGenres        |Api/Movies/MoviesByGenres/|sorted by movie genres|
 
 :pencil2: *Draw here your state machine diagram*
-
-
+Diagram picture can be found in uploads folder:
+https://github.com/nleinone/NikoLPwp/blob/master/uploads/D3_Diagram.PNG
 
 ## Uniform interface
 

@@ -162,14 +162,14 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|                | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:--------------:|:------:|:-----:|:-------:|:------:|:--------:|
-|Movie Collection|X|||X|| 
-|Movie           |X|X|||X|  
-|MovieByGenre    |X|||||  
+|                  | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:----------------:|:------:|:-----:|:-------:|:------:|:--------:|
+|MovieCollection   |  X     |       |         |  X     |          | 
+|MovieItem         |  X     |  X    |         |        |   X      |  
+|UploaderItem      |  X     |  X    |         |        |   X      |  
+|UploaderCollection|  X     |       |         |  X     |          |  
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
-
 
 ## API design
 
@@ -298,7 +298,7 @@ You can get a maximum of 8 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Apiary documentation  |Niko Leinonen|6h| 
+|Resource implementation| Niko Leinonen| 7h| 
+|Other documentation|Niko Leinonen| 2h| 
 |||| 

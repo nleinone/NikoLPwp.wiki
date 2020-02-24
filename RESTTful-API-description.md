@@ -181,7 +181,7 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: The API can be used by a human user, with the desire to add his wishlisted movies to the database. When enough users have submitted suitable amounts of movies to the database, the API can be accessed by non-human clients (computers), bringing the information (wishlisted movies by many human users) for some sort of movie website, or other visual platform. However, the functionalities of the API are used both by human users and computers. 
+:pencil2: The API can be used by a human user, with the desire to add his wishlisted movies to the database. When enough users have submitted suitable amounts of movies to the database, the API can be accessed by non-human clients (computers), bringing the information (wishlisted movies by many human users) for some sort of movie website, or other visual platform. However, the functionalities of the API are used both by human-users and computers. As mentioned before, movie services could stream this movie data to their webpage, providing an realtime stream of different movies, comment about the movie, and possibly uploader information. The user provides the name of the movie, information about the movie (could also just be a comment) and optional uploader information (name/email). If no uploader information is given, name for the uploader is fittingly "John Smith", with arbitary non-existing email address. The API also is capable of listing the movie information solely: If for example the movie genres are given, all different genres can be listed with the API.
 
 
 

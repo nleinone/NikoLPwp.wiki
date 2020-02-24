@@ -122,6 +122,9 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/db_arch.png|ALT TEXT]]
 ## Database implementation
 ---
 <details>

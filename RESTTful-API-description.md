@@ -234,7 +234,7 @@ Another movie related API which similar to the movie wishlister API is an is nam
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Initializing Github wiki and other related stuff|Niko Leinonen| 1h| 
-|Studying the topics|Niko Leinonen|2h| 
-|Writing the report|Niko Leinonen|2h| 
+|Studying the topics|Niko Leinonen|3h| 
+|Writing the report|Niko Leinonen|3h| 
 |||| 
 |||| 

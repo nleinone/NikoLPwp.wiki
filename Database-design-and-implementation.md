@@ -111,11 +111,11 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Uploader: id|Single value|Must be integer|Integer|Unique id number for the uploader|| 
+|Uploader: id|Single value|Must be integer|Integer|Unique id number for the uploader|Primary key| 
 |Uploader: uploader_name|Single value|Cannot be null|String|Unique name for the uploader|| 
 |Uploader: email|Single value|Cannot be null|String|Information about the uploader||
 |Uploader: movies|List|Is an object list|Object list|List of movies linked to the uploader.|| 
-|Movie: id|Single value|Must be integer|Integer|Unique id number for the movie|| 
+|Movie: id|Single value|Must be integer|Integer|Unique id number for the movie|Primary key| 
 |Movie: name|Single value|Cannot be null|String|Name of the movie|| 
 |Movie: genre|Single value|Cannot be null|String|Information about the movie||
 |Movie: uploader_id|Single value|Must be integer|Integer|uploader's unique id connected to the movie.|Foreign key = Uploader: id|

@@ -256,8 +256,8 @@ In this section you can get a maximum of 3.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Database implementation|Niko Leinonen|25-30h| 
+|Documentation|Niko Leinonen|5h| 
 |||| 
 |||| 
 |||| 

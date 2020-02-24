@@ -81,7 +81,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 |MovieCollection       |api/movies/               |Access to all movie items               |
 |MovieItem             |api/movies/<movie name>/  |Access to single movie item             |
 |UploaderCollection    |api/movies/uploaders/     |Access to all uploader items            |
-|Uploader              |api/movies/uploaders/<uploader_name>|Access to single uploader item|
+|Uploader              |api/movies/uploaders/<uploader_name>/|Access to single uploader item|
 
 ## Resources implementation
 <details>

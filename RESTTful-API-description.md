@@ -138,9 +138,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: This API allows its users to add, search, and delete Movies which they would like to watch in the future. The movies are saved in the database and can be accessed by the movie's metadata (introduced by the user when adding the movie in the database). Movies can be prioritized, making them appear in certain order while observing the wishlisted movies.
-Diagram for the concepts:
-[[/nleinone/NikoLPwp/wiki/uploads/|ALT TEXT]]
+:pencil2: There are 3 main concepts are introduced: The customizable, open-ended movie name (yet unique), the also open-ended text snippet, and optional uploader information. The movie name remarks the header of the movie, which the following text snippet describes. For example, the movie name being "Rambo 1", the text snippet after it could be an open-ended small word review, following the optional uploader nickname (and email). The all three concepts combined, an instance of an movie text snippet could be "Rambo 1 (Action) (Niko)" or "Rambo 1 (Was worth it!) (John Smith) (Anon@anon.com)"
+
+These snippets can include anything, from wishlisted movies to just a real-time chatbox streaming user comments about the movies.
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/concept_diagram.png|ALT TEXT]]
 
 ## API uses
 ---

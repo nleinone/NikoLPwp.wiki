@@ -111,11 +111,23 @@ You can get a maximum of 2.0 points in this section:
 </details>
 
 ---
-
-
-
 :pencil2: *Write here your text*
 
+The client's purpose is to provide the textual data for the API system, which is saved in the database, or used to modify the existing data. The human-user client navigates between the 4 resource nodes, being able to observe an collection of items, or individual database items at once. The client starts at the API entry point, which leads to the moviesCollection resource node. In this node, the client can observe all the movie items currently saved in the database. The client can also add a new movie item to the database in this node. With all single movie items visible, the client can navigate to a single movieItem resource node.
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/DL50.png|ALT TEXT]]
+
+In the MovieItem resource node, the client can modify the existing movieItems by issuing DELETE or PUT commands with corresponding controls.
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/DL52.png|ALT TEXT]]
+
+The client can also observe all the uploaders saved in the database. In the GUI, when user is asked to provide new movie name, the client is also asked to provide uploader information. When the user has given (or default values are used in the case of empty input), uploader is first added to the collection, and after that, movie is added to the collection, linking the uploaderItem and the movieItem together.
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/DL53.png|ALT TEXT]]
+
+If the client issues an get request to the all uploaders (in the uploaderCollection), every single uploaderItem is visited and information gathered from them.
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/DL54.png|ALT TEXT]]
 
 
 ## Client design

@@ -78,7 +78,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+For the future work, more features could be addedd to the client and server application. For the server application, the application could search for movie names from the existing movie APIs, perform a string matching, and give the uploaded movie a rating, which has been given in the external API. If the client could give his/her rating with the movie wishlister, these rating could be them compared and observed. Searching other information from the external movie databases in general could be interesting feature to add.
 
+For the client application, besides a the improvement of the graphical side, more options could be added for the client: Right now the client can only insert the name and an information about the movie (with the user information). With more developement, the client and human-user could add more information about the movie, and about him/her self. This could expand the information variety of the database models.
+
+The API resources are currently tested with pytest library, consisting unit tests for basic API operations (get, put, delete, post). The test coverage could be increased with more complex tests. Also the client tests could be added to test the user inputs and User interface functionalities.
 
 ## Lessons learnt
 

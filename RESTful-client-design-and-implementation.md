@@ -125,7 +125,7 @@ The client can also observe all the uploaders saved in the database. In the GUI,
 
 [[https://github.com/nleinone/NikoLPwp/blob/master/uploads/DL53.png|ALT TEXT]]
 
-If the client issues an get request to the all uploaders (in the uploaderCollection), every single uploaderItem is visited and information gathered from them.
+If the client issues an get request to the all uploaders (in the uploaderCollection), every single uploaderItem is visited and information gathered from them. This also removes all orphan uploaders from the database, meaning all the uploaders without any movies left linked to them.
 
 [[https://github.com/nleinone/NikoLPwp/blob/master/uploads/DL54.png|ALT TEXT]]
 

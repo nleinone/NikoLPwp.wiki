@@ -121,7 +121,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
-
+The main thing I learned from this course was the concepts regarding to the restful APIs, which relevantly new concept for me. As this course focused a lot to the implementation and practical aspects of the APIs, programming practice was useful, as it always is. As many other courses does not focus on the documentation, I learned the use of github wiki page, and the importance of clear documentation. I also learned how to use the apiary API documentation tool.
 
 ## Comments about the project
 
@@ -160,7 +160,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+The most difficult part of this course was the time management, since the concept of restful API is broad and demands lots of time to properly learn. I started this course at the summer course, yet I did not have enough time due working full time and writing my master's thesis at the same time. As an course concepts, the most difficult part was the understanding of the hypermedia concepts. First it was hard to grasp the navigation of the resource nodes with the controls, but when enough time was poured into studying the subject, it was clear how it worked.
 
+The easiest parts were the beginning parts, since it only required some basic knowledge of python programming, which I feel comfortable. Some of the exercises were some what complex and fun at the same time. Example of this is the Maze exercise.
 
 ## Comments about the course
 
@@ -197,6 +199,8 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
+The amount of stuff learned from this course was sufficient. I think more concrete examples should be given for the documentation, for example, in the Deadline 4 and 5: Maybe add example pictures? In earlier deadlines, continue giving example sentences to avoid misinterpretations. 
 
 # Project management
 ---
@@ -236,7 +240,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Final thoughts|Niko Leinonen|1,5h| 
 |||| 
 |||| 
 |||| 

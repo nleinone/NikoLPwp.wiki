@@ -285,11 +285,28 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/screen1.png|ALT TEXT]]
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/screen2.png|ALT TEXT]]
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/screen3.png|ALT TEXT]]
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/screen4.png|ALT TEXT]]
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/screen5.png|ALT TEXT]]
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/screen6.png|ALT TEXT]]
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/screen7.png|ALT TEXT]]
+
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/screen8.png|ALT TEXT]]
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Implementation|Niko Leinonen|30h| 
+|Documentation|Niko Leinonen|15h| 
+|Screenshots|Niko Leinonen|3h| 
 |||| 
 |||| 

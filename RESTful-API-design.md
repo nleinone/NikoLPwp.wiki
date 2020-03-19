@@ -118,7 +118,7 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url             | Resource description                   |
 |:--------------------:|:------------------------:|:--------------------------------------:|
 |MovieCollection       |api/movies/               |Access to all movie items               |
-|MovieItem             |api/movies/<movie>/       |Access to single movie item             |
+|MovieItem             |api/movies/uploaders/     |Access to single movie item             |
 |UploaderCollection    |api/movies/uploaders/     |Access to all uploader items            |
 |Uploader              |api/movies/uploaders/<uploader_name>|Access to single uploader item|
 

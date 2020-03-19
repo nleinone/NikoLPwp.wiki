@@ -293,7 +293,7 @@ You can get a maximum of 8 points in this section:
 
 :pencil2: *Write here your text*
 
-Every resource only have one logical URI with fetch and editing capabilities. Client and server operate in separate way: Client only hands requests for the server, and server only operates with those requests. No direct database modifications are made in the client side. 
+Every resource only have one logical URI with fetch and editing capabilities. Client and server operate in separate way: Client only hands requests for the server, and server only operates with those requests. No direct database modifications are made in the client side. Every node has its' hypermedia controls for navigation.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|

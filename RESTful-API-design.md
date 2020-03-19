@@ -293,7 +293,21 @@ You can get a maximum of 8 points in this section:
 
 :pencil2: *Write here your text*
 
-Every resource only have one logical URI with fetch and editing capabilities. Client and server operate in separate way: Client only hands requests for the server, and server only operates with those requests. No direct database modifications are made in the client side. Every node has its' hypermedia controls for navigation.
+Addressability:
+
+Every resource have one logical unique URI with fetch and editing capabilities.
+
+Uniform interface:
+
+While the client is navigating through different resources, client can observe and perform various different actions by hypermedia controls, without knowing them in advance.
+
+Connectedness:
+
+Resources are all directly or indirectly reachable by other resources, with previously stated unique logical URI addresses.
+
+Statelessness:
+
+Client and server operate in separate way: Client only hands requests for the server, and server only operates with those requests. No direct database modifications are made in the client side. No state about the client session is stored in the server side.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|

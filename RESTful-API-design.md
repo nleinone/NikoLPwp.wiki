@@ -124,7 +124,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 Diagram picture can be found in uploads folder:
-[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/resource_arch.png|ALT TEXT]]
+[[https://github.com/nleinone/NikoLPwp/blob/master/uploads/new_design_diagram.png|ALT TEXT]]
 
 ## Uniform interface
 
